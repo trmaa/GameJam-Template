@@ -54,7 +54,7 @@ typedef struct {
 //----------------------------------------------------------------------------------
 // Global Variables Definition
 //----------------------------------------------------------------------------------
-static Vector2 sensitivity = { 0.001f, 0.001f };
+static Vector2 sensitivity = { 0.005f, 0.005f };
 
 static Body player = { 0 };
 static Vector2 lookRotation = { 0 };
@@ -79,8 +79,8 @@ int main(void)
 
 	// Initialization
 	//--------------------------------------------------------------------------------------
-	const int screenWidth = 800;
-	const int screenHeight = 450;
+	const int screenWidth = 1280;
+	const int screenHeight = 720;
 
 	InitWindow(screenWidth, screenHeight, "raylib [core] example - 3d camera fps");
 
