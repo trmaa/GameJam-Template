@@ -77,7 +77,7 @@ $(out): $(obj)
 	@echo -e '\e[45mMD .obj-$(targ)\e[0m'
 	@mkdir -p .obj-$(targ)
 
-.PHONY: all clean run list-targets
+.PHONY: all clean run list-targets commit
 
 run: $(out)
 	@echo -e '\e[42mRUN $(out)\e[0m'
@@ -89,3 +89,8 @@ clean:
 
 list-targets:
 	@for t in $(targs); do echo $$t; done
+
+commit:
+	git add .
+	git commit -m "auto"
+	git push
