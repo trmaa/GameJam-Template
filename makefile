@@ -71,7 +71,7 @@ $(out): $(obj)
 
 .obj-$(targ)/%.o: src/%.cc $(hdr) makefile $(targ).mk | .obj-$(targ)
 	@echo -e '\e[35mCXX $<\e[0m'
-	@$(cc) -c $< -o $@ $(ccf) -lstdc++ -std=c++23
+	@$(cc) -c $< -o $@ $(ccf) -lstdc++ -std=c++23 2>/dev/null # C++ needs tu shut the fuck up
 
 .obj-$(targ):
 	@echo -e '\e[45mMD .obj-$(targ)\e[0m'
